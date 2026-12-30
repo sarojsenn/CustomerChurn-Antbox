@@ -1,0 +1,9 @@
+status,rows,revenue
+exact_duplicate,34014.0,430495.24
+kept_cancellation,17294.0,-703310.1
+kept_sale,762452.0,16760265.85
+missing_customer_id,219458.0,2468184.68
+non_product_code,5879.0,-45873.55
+sheet_overlap,22523.0,377488.45
+zero_or_negative_price,5751.0,0.0
+TOTAL_RAW,1067371.0,19287250.57

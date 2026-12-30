@@ -1,0 +1,9 @@
+test_cutoff,model,customers,churn_rate,pr_auc,roc_auc,brier
+2010-12-14,recency_baseline,3406,0.6474,0.7757,0.6703,0.2745
+2010-12-14,logistic_regression,3406,0.6474,0.8322,0.7686,0.2654
+2011-03-14,recency_baseline,3260,0.5681,0.7076,0.6852,0.2244
+2011-03-14,logistic_regression,3260,0.5681,0.7858,0.7708,0.1936
+2011-06-12,recency_baseline,2640,0.503,0.631,0.6534,0.2349
+2011-06-12,logistic_regression,2640,0.503,0.7478,0.7701,0.1953
+2011-09-10,recency_baseline,2785,0.3824,0.5267,0.6559,0.2443
+2011-09-10,logistic_regression,2785,0.3824,0.6392,0.7572,0.2023

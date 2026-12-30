@@ -1,0 +1,5 @@
+test_cutoff,last_train_label_end,features_unchanged_without_future
+2010-12-14,2010-12-14,True
+2011-03-14,2011-03-14,True
+2011-06-12,2011-06-12,True
+2011-09-10,2011-09-10,True
